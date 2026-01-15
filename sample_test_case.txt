@@ -1,0 +1,4 @@
+1. Navigate to https://example.com
+2. Verify the page title contains "Example"
+3. Click on "More information" link
+4. Take a screenshot
